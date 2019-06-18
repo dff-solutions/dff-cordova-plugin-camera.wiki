@@ -32,3 +32,4 @@ In Android ist die Orientierung invertiert. Sprich 90 Grad entsprechen 270 und u
 ### Links
 - [camera2 API](https://developer.android.com/reference/android/hardware/camera2/package-summary)
 - [camera versioning](https://source.android.com/devices/camera/versioning)
+- [Dagger2 for Android Beginners](https://medium.com/@harivigneshjayapalan/dagger-2-for-android-beginners-introduction-be6580cb3edb)
