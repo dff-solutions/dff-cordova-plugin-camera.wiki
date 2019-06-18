@@ -1,11 +1,22 @@
 # Camera2
+<!-- TOC depthFrom:2 -->
+
+- [Technische Anforderungen](#technische-anforderungen)
+- [Ablauf der App](#ablauf-der-app)
+    - [Genereller Ablauf](#genereller-ablauf)
+    - [CameraActivity](#cameraactivity)
+    - [Orientation](#orientation)
+- [Dagger](#dagger)
+- [Links](#links)
+
+<!-- /TOC -->
 
 ## Technische Anforderungen
 - [x] Android
   - [x] `>= 5.0`
 
 ## Ablauf der App
-Die folgenden Diagramme veranschaulichen den Ablauf vom `Camera Plugin`
+Die folgenden Diagramme veranschaulichen den Ablauf vom `Camera Plugin`.
 
 ### Genereller Ablauf
 ![](https://github.com/dff-solutions/dff-cordova-plugin-camera/wiki/assets/GeneralSequence.svg)
@@ -21,15 +32,16 @@ Die folgenden Diagramme veranschaulichen den Ablauf vom `Camera Plugin`
 Die Grafik zeigt einen detailierteren Ablauf der `CameraAcitivty`. 
 ![](https://github.com/dff-solutions/dff-cordova-plugin-camera/wiki/assets/CameraFlowchart.svg)
 
-## Dagger
-![](https://github.com/dff-solutions/dff-cordova-plugin-camera/wiki/assets/DaggerComponets.svg)
 
 ### Orientation
 In Android ist die Orientierung invertiert. Sprich 90 Grad entsprechen 270 und umgekehrt. Das nachfolgende Diagramm zeigt wie das `Camera Plugin` die aktuelle Rotation bestimmt.
 
 ![](https://github.com/dff-solutions/dff-cordova-plugin-camera/wiki/assets/Orientation.svg)
 
-### Links
+## Dagger
+![](https://github.com/dff-solutions/dff-cordova-plugin-camera/wiki/assets/DaggerComponets.svg)
+
+## Links
 - [Camera2 API](https://developer.android.com/reference/android/hardware/camera2/package-summary)
 - [Camera versioning](https://source.android.com/devices/camera/versioning)
 - [Dagger2 for Android Beginners](https://medium.com/@harivigneshjayapalan/dagger-2-for-android-beginners-introduction-be6580cb3edb)
